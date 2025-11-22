@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Profesional - [Nama Anda]</title>
+    <!-- Memuat Tailwind CSS untuk Styling Modern dan Responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Memuat Lucide Icons untuk Ikon -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1f2937;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: #0d9488; /* Warna teal untuk aksen */
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8 lg:p-12">
+
+    <!-- Kontainer Utama CV -->
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden">
+
+        <!-- Header Profil (Nama, Jabatan, Kontak) -->
+        <header class="bg-gray-800 p-8 sm:p-10 text-white rounded-t-xl">
+            <div class="flex flex-col sm:flex-row items-center sm:space-x-8">
+                <!-- Foto Profil Placeholder (Ganti dengan URL foto asli Anda) -->
+                <div class="flex-shrink-0 mb-4 sm:mb-0">
+                    <img src="https://placehold.co/120x120/10b981/ffffff?text=Foto" alt="" 
+                         class="w-32 h-32 rounded-full border-4 border-white object-cover shadow-lg">
+                </div>
+                <!-- Detail Nama dan Jabatan -->
+                <div class="text-center sm:text-left">
+                    <h1 class="text-4xl font-extrabold mb-1">AYUB RAFANDI</h1>
+                    <p class="text-xl font-light text-gray-300">Data Scientist | Pengembang Full-Stack</p>
+                    <div class="flex justify-center sm:justify-start space-x-4 mt-3 text-sm">
+                        <!-- Kontak -->
+                        <span class="flex items-center space-x-1">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                            <span>ayub.rafandi@email.com</span>
+                        </span>
+                        <span class="flex items-center space-x-1">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                            <span>+62 812-3456-7890</span>
+                        </span>
+                        <span class="flex items-center space-x-1">
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            <span>Jakarta, Indonesia</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Link Sosial Media -->
+            <div class="flex justify-center sm:justify-end space-x-5 mt-6 border-t border-gray-700 pt-4">
+                <a href="#" class="text-gray-300 hover:text-teal-400 transition flex items-center space-x-1">
+                    <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    <span class="hidden sm:inline">LinkedIn</span>
+                </a>
+                <a href="#" class="text-gray-300 hover:text-teal-400 transition flex items-center space-x-1">
+                    <i data-lucide="github" class="w-5 h-5"></i>
+                    <span class="hidden sm:inline">GitHub</span>
+                </a>
+                <a href="#" class="text-gray-300 hover:text-teal-400 transition flex items-center space-x-1">
+                    <i data-lucide="globe" class="w-5 h-5"></i>
+                    <span class="hidden sm:inline">Portofolio</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- Konten CV (Ringkasan, Pengalaman, Pendidikan, Keterampilan) -->
+        <main class="p-8 sm:p-10 lg:p-12 space-y-10">
+
+            <!-- Bagian Ringkasan Profesional -->
+            <section>
+                <h2 class="section-title">Ringkasan Profesional</h2>
+                <p class="text-gray-700 leading-relaxed">
+                    Seorang Data Scientist yang berorientasi pada hasil dengan 5 tahun pengalaman dalam membangun model prediktif yang skalabel dan solusi analisis data yang mendalam. Memiliki keahlian kuat dalam Python, Machine Learning, dan visualisasi data, serta rekam jejak yang terbukti dalam mendorong pengambilan keputusan berbasis data yang menghasilkan peningkatan efisiensi operasional sebesar 20% di sektor Keuangan dan Teknologi. Bersemangat untuk memecahkan masalah kompleks dengan pendekatan yang inovatif.
+                </p>
+            </section>
+
+            <!-- Bagian Pengalaman Kerja -->
+            <section>
+                <h2 class="section-title">Pengalaman Kerja</h2>
+                
+                <!-- Pengalaman 1 -->
+                <div class="mb-6 border-l-4 border-teal-500 pl-4">
+                    <h3 class="text-xl font-semibold text-gray-800">Senior Data Scientist</h3>
+                    <p class="text-teal-600 font-medium">Tech Innovate Solutions</p>
+                    <p class="text-sm text-gray-500 mb-2">Januari 2021 – Sekarang | Jakarta</p>
+                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                        <li>Memimpin tim data science untuk mengembangkan sistem rekomendasi real-time yang meningkatkan *engagement* pengguna sebesar 30%.</li>
+                        <li>Merancang dan mengimplementasikan arsitektur MLOps untuk penyebaran model Machine Learning secara berkelanjutan.</li>
+                        <li>Melakukan analisis *big data* menggunakan Spark/Databricks, menghasilkan laporan strategis untuk C-level.</li>
+                    </ul>
+                </div>
+
+                <!-- Pengalaman 2 -->
+                <div class="mb-6 border-l-4 border-teal-500 pl-4">
+                    <h3 class="text-xl font-semibold text-gray-800">Junior Data Analyst</h3>
+                    <p class="text-teal-600 font-medium">Fintech Growth Capital</p>
+                    <p class="text-sm text-gray-500 mb-2">Juni 2018 – Desember 2020 | Surabaya</p>
+                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                        <li>Mengembangkan dasbor interaktif menggunakan Tableau dan Power BI untuk melacak Key Performance Indicators (KPI) utama.</li>
+                        <li>Membersihkan dan memproses data dari berbagai sumber untuk memastikan kualitas data yang tinggi.</li>
+                        <li>Mendukung tim risiko dengan memodelkan probabilitas gagal bayar pinjaman.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+            <!-- Bagian Pendidikan -->
+            <section>
+                <h2 class="section-title">Pendidikan</h2>
+                
+                <!-- Pendidikan 1 -->
+                <div class="mb-6 border-l-4 border-cyan-500 pl-4">
+                    <h3 class="text-xl font-semibold text-gray-800">Magister Ilmu Komputer (Fokus: Kecerdasan Buatan)</h3>
+                    <p class="text-cyan-600 font-medium">Institut Teknologi Unggul</p>
+                    <p class="text-sm text-gray-500">2016 – 2018 | IPK: 3.85/4.00</p>
+                    <p class="text-gray-700 text-sm mt-1">Tesis: "Deep Learning untuk Segmentasi Citra Medis Otomatis"</p>
+                </div>
+
+                <!-- Pendidikan 2 -->
+                <div class="mb-6 border-l-4 border-cyan-500 pl-4">
+                    <h3 class="text-xl font-semibold text-gray-800">Sarjana Teknik Informatika</h3>
+                    <p class="text-cyan-600 font-medium">Universitas Sains dan Teknologi</p>
+                    <p class="text-sm text-gray-500">2012 – 2016 | IPK: 3.60/4.00</p>
+                </div>
+
+            </section>
+
+            <!-- Bagian Keterampilan -->
+            <section>
+                <h2 class="section-title">Keterampilan</h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Keterampilan Teknis -->
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                            <i data-lucide="cpu" class="w-5 h-5 mr-2 text-teal-600"></i>
+                            Teknis Data & ML
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag">Python (Pandas, NumPy)</span>
+                            <span class="skill-tag">Machine Learning (Scikit-learn)</span>
+                            <span class="skill-tag">Deep Learning (TensorFlow, PyTorch)</span>
+                            <span class="skill-tag">Model Prediktif</span>
+                            <span class="skill-tag">Statistika</span>
+                        </div>
+                    </div>
+
+                    <!-- Keterampilan Database & Big Data -->
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                            <i data-lucide="database" class="w-5 h-5 mr-2 text-teal-600"></i>
+                            Database & Big Data
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag">SQL (PostgreSQL, MySQL)</span>
+                            <span class="skill-tag">NoSQL (MongoDB)</span>
+                            <span class="skill-tag">Apache Spark</span>
+                            <span class="skill-tag">Databricks</span>
+                            <span class="skill-tag">Airflow</span>
+                        </div>
+                    </div>
+
+                    <!-- Keterampilan Lainnya -->
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                            <i data-lucide="layout-grid" class="w-5 h-5 mr-2 text-teal-600"></i>
+                            Tools & Lainnya
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag">Git/GitHub</span>
+                            <span class="skill-tag">Docker/Kubernetes</span>
+                            <span class="skill-tag">Cloud (AWS/GCP)</span>
+                            <span class="skill-tag">Tableau</span>
+                            <span class="skill-tag">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-gray-100 p-6 text-center text-gray-500 text-sm rounded-b-xl">
+            Diperbarui terakhir: November 2025. Dibuat dengan Tailwind CSS.
+        </footer>
+
+    </div>
+
+    <script>
+        // Inisialisasi Lucide Icons
+        lucide.createIcons();
+
+        // Skrip untuk memastikan responsiveness yang lebih baik (Opsional)
+        window.addEventListener('resize', () => {
+            // Logika kustom jika diperlukan saat resize
+            console.log("Window resized. CV layout adapted.");
+        });
+    </script>
+    
+    <!-- Custom CSS untuk Tag Keterampilan -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'teal': {
+                            '50': '#f0fdfa',
+                            '100': '#ccfbf1',
+                            '200': '#99f6e4',
+                            '300': '#5eead4',
+                            '400': '#2dd4bf',
+                            '500': '#0d9488',
+                            '600': '#047871',
+                            '700': '#0f766e',
+                            '800': '#115e59',
+                            '900': '#134e4a',
+                            '950': '#042f2e',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/css">
+        .skill-tag {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.875rem; /* text-sm */
+            font-weight: 500; /* font-medium */
+            line-height: 1;
+            color: #0d9/* text-teal-600 */488; 
+            background-color: #ccfbf1; /* bg-teal-100 */
+            border-radius: 0.5rem; /* rounded-lg */
+            border: 1px solid #5eead4; /* border-teal-300 */
+            transition: all 0.2s;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        }
+        .skill-tag:hover {
+            background-color: #99f6e4; /* hover:bg-teal-200 */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</body>
+</html>
